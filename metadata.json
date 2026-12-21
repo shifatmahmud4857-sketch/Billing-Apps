@@ -1,0 +1,6 @@
+{
+  "name": "Bill Collect",
+  "description": "WiFi/ISP monthly bill collection, daily closing, office handover, PDF reports, backup, app lock, and smart next-month reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
